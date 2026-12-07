@@ -1,0 +1,5 @@
+﻿setting,split,n_faces,n_fake,face_auc
+"R1 (RetinaFace, 30% margin)",val,54051,11883,0.9837909215975089
+"R1 (RetinaFace, 30% margin)",test,121876,26799,0.9841629634998439
+"R1_m0 (RetinaFace, no margin)",val,54051,11883,0.9792888112617275
+"R1_m0 (RetinaFace, no margin)",test,121876,26799,0.9783036540675506

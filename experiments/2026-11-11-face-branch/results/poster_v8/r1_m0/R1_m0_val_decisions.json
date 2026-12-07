@@ -1,0 +1,12 @@
+{
+ "method": "R1 × 0% 余量（full_m0）",
+ "target_tpr_from_ASAP_val": 0.8931623931623932,
+ "val_img_auc_face": 0.9624318621268363,
+ "threshold_face": 0.47644678,
+ "val_tpr_face": 0.8931623931623932,
+ "fusion_choice": "wavg_logit(w_asap=0.3)",
+ "fusion_w": 0.3,
+ "fusion_cv_auc": 0.9751003787451452,
+ "threshold_fused": 0.8995457507560979,
+ "n_val_no_cand": 15
+}

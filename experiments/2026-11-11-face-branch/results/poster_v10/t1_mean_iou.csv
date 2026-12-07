@@ -1,0 +1,4 @@
+﻿method,gate,mean_iou
+ASAP,— (ASAP own box),0.7443176529859847
+ASAP + face branch,"ASAP image-side: max(FS,FA) >= 0.5",0.7724446724900873
+ASAP + face branch,"fused image-side: z >= tau=1.0544, face detected",0.7959323332916366

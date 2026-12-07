@@ -1,0 +1,12 @@
+{
+ "method": "R1（RetinaFace）",
+ "target_tpr_from_ASAP_val": 0.8931623931623932,
+ "val_img_auc_face": 0.9682496395994296,
+ "threshold_face": 0.5764301,
+ "val_tpr_face": 0.8931623931623932,
+ "fusion_choice": "wavg_logit(w_asap=0.25)",
+ "fusion_w": 0.25,
+ "fusion_cv_auc": 0.97686066972937,
+ "threshold_fused": 1.0543657364200971,
+ "n_val_no_cand": 15
+}

@@ -8,7 +8,7 @@
 
 从 DGM4 元数据读取 MTCNN 框。框与图像篡改真值框完全匹配时标为假，按篡改类别区分 FS 和 FA。其余框标为真。按 split 内图像和框坐标去重。有效人脸共 552,104 张，train、val、test 分别为 377,800、53,535、120,769。来源为 `results/step2_face_counts.csv` 和服务器快照的 `step2_records.log` 第 1 行。
 
-分类器为 EfficientNet-B4 NS，输出一个二分类 logit，采用二元交叉熵损失。训练以有放回加权采样平衡真假，每 epoch 120,000 张。两次训练的 batch size 均为 64，初始学习率为 0.0001。主模型将框四周各外扩 30%，截断到图像边界，按 val 逐脸 AUC 选中第 7 个 epoch。0% 模型选中第 8 个 epoch。来源为快照中两个 run 的 `args.json`、`history.jsonl` 和 `scripts/train_face.py`。R1 使用 RetinaFace 检测框，主模型按同样的 30% 边距裁剪，分类器输入为 224×224。
+分类器为 EfficientNet-B4 NS，输出一个二分类 logit，采用二元交叉熵损失。训练以有放回加权采样平衡真假，每 epoch 120,000 张。两次训练的 batch size 均为 64，初始学习率为 0.0001。主模型将框四周各外扩 30%，截断到图像边界，按 val 逐脸 AUC 选中第 7 个 epoch。0% 模型选中第 8 个 epoch。文件名中的 m0 指 0% 边距版本。来源为快照中两个 run 的 `args.json`、`history.jsonl` 和 `scripts/train_face.py`。R1 使用 RetinaFace 检测框，主模型按同样的 30% 边距裁剪，分类器输入为 224×224。
 
 ### 分数与输出框
 
